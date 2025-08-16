@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-red_custom: #8C1007;
+}
+
+@layer components {
+    .card {
+        @apply bg-white rounded-lg shadow-xl p-4 ring-1 ring-gray-300    mx-3 my-3;
+    }
+}
+
+@layer base {
+    h3 {
+        @apply text-lg font-semibold text-gray-800;
+    }
+    p {
+        @apply text-gray-500 font-light;
+    }
+}
+
+@layer utilities {
+    .flex-center {
+        @apply flex items-center justify-center;
+    }
+}
